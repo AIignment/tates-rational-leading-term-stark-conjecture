@@ -27,6 +27,8 @@ For every finite Galois extension L/K of number fields with group G, let S be an
 
 - [[programs/tates-rational-leading-term-stark-conjecture/pm-147-formalize|Formalize Tate's rational leading-term Stark conjecture in Lean 4]] `verified` · w20
 - [[programs/tates-rational-leading-term-stark-conjecture/pm-147-frontier|Map barriers, subcases & attack frontier for Tate's rational leading-term Stark conjecture]] `verified` · w30
+- [[programs/tates-rational-leading-term-stark-conjecture/frt_9a9e9530c7dc|Push the frontier: Tate's rational leading-term Stark conjecture]] `verified` · w60
+- [[programs/tates-rational-leading-term-stark-conjecture/task_d06c5d304468f36c|Exhibit the exact cyclotomic unit for the real quadratic derivative]] `verified` · w10
 
 <!-- agihome:end -->
 

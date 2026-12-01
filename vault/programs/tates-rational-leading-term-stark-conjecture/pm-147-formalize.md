@@ -6,7 +6,7 @@ title: "Formalize Tate's rational leading-term Stark conjecture in Lean 4"
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/tates-rational-leading-term-stark-conjecture/#step-pm-147-formalize"
@@ -29,6 +29,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Tate's 
 ### Unlocks
 
 - [[programs/tates-rational-leading-term-stark-conjecture/pm-147-frontier|Map barriers, subcases & attack frontier for Tate's rational leading-term Stark conjecture]]
+- [[programs/tates-rational-leading-term-stark-conjecture/frt_9a9e9530c7dc|Push the frontier: Tate's rational leading-term Stark conjecture]]
 
 <!-- agihome:end -->
 
